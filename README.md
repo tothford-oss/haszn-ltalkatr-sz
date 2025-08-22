@@ -1,0 +1,1 @@
+# haszn-ltalkatr-sz
